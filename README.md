@@ -62,3 +62,4 @@ Add every household device to the dashboard in the first sitting, even the kids'
 Sophos Home Premium is a product of Sophos, and Windows is a trademark of Microsoft. This page is an independent write-up and is not affiliated with or endorsed by either company. Feature availability can change between versions and subscription tiers.
 
 <!-- m:4cd7d19222 -->
+
